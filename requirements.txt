@@ -1,0 +1,7 @@
+ipykernel
+kaggle
+kagglehub
+numpy
+pandas
+scikit-learn
+xgboost

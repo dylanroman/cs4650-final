@@ -1,0 +1,9 @@
+name: cs4650-final
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - llvm-openmp
+  - pip
+  - pip:
+    - -r requirements.txt
